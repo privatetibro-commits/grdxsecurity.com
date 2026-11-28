@@ -23,3 +23,5 @@
 - cctv.jpg: File:AUA Paramaz Avedisian Building - security camera (June 2023).JPG by Benoît Prieur, CC0, https://commons.wikimedia.org/wiki/File:AUA_Paramaz_Avedisian_Building_-_security_camera_(June_2023).JPG
 - fire-corridor.jpg: File:Vitoria - Mendizorroza - Frontón - Pasillo -BT- 01.jpg by Basotxerri, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vitoria_-_Mendizorroza_-_Front%C3%B3n_-_Pasillo_-BT-_01.jpg
 - event-hall.jpg: File:Svatební hostina v zámeckém sále.jpg by Kata sp, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Svatebn%C3%AD_hostina_v_z%C3%A1meck%C3%A9m_s%C3%A1le.jpg
+- baltimore-harbor.jpg: File:Baltimore Inner Harbor from Federal Hill.jpg, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Baltimore_Inner_Harbor_from_Federal_Hill.jpg
+- capitol-night.jpg: File:United States Capitol at Night (11487173253).jpg, CC BY 2.0, https://commons.wikimedia.org/wiki/File:United_States_Capitol_at_Night_(11487173253).jpg
