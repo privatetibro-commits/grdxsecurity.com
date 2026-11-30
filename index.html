@@ -477,16 +477,28 @@ footer .fshield{height:96px;margin-bottom:14px}
 .bhimg figcaption,.bimg figcaption{font-size:.88rem;color:var(--mut);margin-top:8px;line-height:1.45}
 .bcardl{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.2s}.bcardl:hover{border-color:var(--blue);transform:translateY(-2px)}.bcardl img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .bby{display:flex;gap:12px;align-items:center;margin-top:18px}.bby img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#dfe4ec;transform:scale(1);}.bby b{display:block;font-size:.98rem}.bby span{font-size:.86rem;color:var(--mut);line-height:1.35;display:block}
-.abox{display:flex;max-width:none!important;gap:18px;align-items:flex-start;border-top:1px solid var(--line);margin-top:40px;padding-top:28px;max-width:68ch}.abox img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#dfe4ec;flex:none}.abox small{display:block;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.abox b{display:block;font-size:1.1rem}.abox span{display:block;font-size:.9rem;color:#0b4fc4;margin-bottom:6px}.abox p{margin:0!important;font-size:.95rem!important}
+.abox{display:flex;max-width:none!important;gap:18px;align-items:flex-start;border-top:1px solid var(--line);margin-top:40px;padding-top:28px;max-width:68ch}.abox img.av-team{padding:16px}.abox img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;background:#dfe4ec;flex:none}.abox small{display:block;font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.abox b{display:block;font-size:1.1rem}.abox span{display:block;font-size:.9rem;color:#0b4fc4;margin-bottom:6px}.abox p{margin:0!important;font-size:.95rem!important}
 .bcta{display:flex;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:26px 28px;margin:4px 0 32px}.bcta .btag{margin-bottom:10px}.bcta b{display:block;font:800 clamp(1.4rem,2.2vw,1.8rem)/1.05 var(--disp);text-transform:uppercase;color:var(--ink);margin-bottom:10px}.bcta p{margin:0 0 18px!important;font-size:.98rem!important;color:#3a3f46!important}.bcta-b{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}.bcta-b .btn{text-decoration:none!important;color:#fff!important}.bcta-tel{font-weight:600;color:var(--ink)!important;text-decoration:none!important}.bcta img{width:110px;height:auto;flex:none}@media (max-width:640px){.bcta{padding:22px 20px}.bcta img{display:none}.bcta-b .btn{width:100%;justify-content:center}}
 .bhero{padding-bottom:8px}.blog.s{padding-top:24px}
 .fph{white-space:nowrap}
 @media (min-width:1021px){body:has(.blog .rail) .callfab{display:none}}
 @media (max-width:640px){.blog .pr table,.blog .pr thead,.blog .pr tbody,.blog .pr tr,.blog .pr td{display:block;width:100%}.blog .pr thead{display:none}.blog .pr tr{border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden;background:#fff}.blog .pr td{border:0;border-top:1px solid var(--line);padding:8px 12px}.blog .pr td:first-child{border-top:0;background:var(--ink);color:#fff;font-weight:600}.blog .pr td:not(:first-child):before{content:attr(data-l);display:block;font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}.blog .pr tr:nth-child(even) td{background:#fff}.blog .pr tr:nth-child(even) td:first-child{background:var(--ink)}.fph{font-size:2rem}}
 .blog .pr p.disc{max-width:none!important;border-top:1px solid var(--line);margin-top:36px;padding-top:24px;font-size:.9rem!important;color:var(--mut)!important}
+.blog .rail .toc b{display:flex;justify-content:space-between;margin-bottom:10px}
+.tocp{height:3px;background:var(--line);border-radius:3px;margin:0 0 12px;overflow:hidden}.tocp i{display:block;height:100%;width:0;background:var(--blue);transition:width .15s}
+.blog .toc a[data-b],.mtoc a[data-b]{display:flex;gap:10px;align-items:baseline;padding:6px 10px;border-left:0;border-radius:6px;color:var(--mut);font-size:.92rem;text-decoration:none}
+.blog .toc a[data-b] span,.mtoc a[data-b] span{font:500 .72rem var(--mono);color:#9aa1ab;min-width:18px}
+.blog .toc a[data-b]:hover,.mtoc a[data-b]:hover{background:#f1f4f9;color:var(--ink)}
+.blog .toc a[data-b].on{background:#eaf1ff;color:#0b4fc4;font-weight:600}.blog .toc a[data-b].on span{color:#0b4fc4}
+.mtoc{display:none;background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 24px}
+.mtoc summary{cursor:pointer;list-style:none;padding:14px 16px;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mtoc summary::-webkit-details-marker{display:none}.mtoc summary:after{content:"+";font-size:1.3rem;color:var(--blue)}.mtoc[open] summary:after{content:"–"}
+.mtoc small{font-weight:400;color:var(--mut);font-size:.8rem;margin-left:auto}
+.mtoc nav{padding:6px 8px 10px;border-top:1px solid var(--line);display:grid}
+@media (max-width:1020px){.mtoc{display:block}}
 .call{background:#fff;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:0 8px 8px 0;padding:14px 18px!important;max-width:68ch}
 .blog .rail{gap:16px}
-.blog .rail{position:static;align-self:stretch;display:block}.blog .rail .box{margin-bottom:16px}.blog .rail .toc{position:sticky;top:88px;max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:thin}.blog .rail .toc a{padding:5px 0 5px 12px}.av-team{background:var(--ink)!important;object-fit:contain!important;padding:9px;box-sizing:border-box}
+.blog .rail{position:static;align-self:stretch;display:block}.blog .rail .box{margin-bottom:16px}.blog .rail .toc{position:sticky;top:88px;max-height:calc(100vh - 110px);overflow:auto;scrollbar-width:thin}.blog .rail .toc a{padding:5px 0 5px 12px}.av-team{background:var(--ink)!important;object-fit:contain!important;object-position:center!important;padding:11px;box-sizing:border-box;box-shadow:inset 0 0 0 2px rgba(0,112,255,.35)}
 .blog .rail .toc a{font-size:.9rem;line-height:1.35}
 @media (max-width:1020px){.bhero{padding-top:32px}.blog .rail .toc{display:none}}
 </style>
@@ -706,7 +718,7 @@ footer .fshield{height:96px;margin-bottom:14px}
  <div class="lg"><span>GRDX™ and iGlobal Security Group are trade names of iGlobal Group, LLC. Trademark Serial No. 50136847.</span><span>Photo credits: Wikimedia Commons contributors (CC BY / BY-SA)</span></div>
 </div></footer>
 <a class="callfab" href="tel:+18333504739" aria-label="Call GRDX 24/7 at (833) 350-4739"><span class="cf-ic"><svg class="ico"><use href="#i-phone"/></svg></span><span class="cf-tx"><small>24/7 supervisor</small>(833) 350-4739</span></a>
-<script src="/assets/site.js?v=202612010040"></script>
+<script src="/assets/site.js?v=202612010046"></script>
 
 </body>
 </html>
